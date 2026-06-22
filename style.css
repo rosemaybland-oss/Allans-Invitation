@@ -86,9 +86,9 @@ body {
 ========================= */
 .poster-text {
     position: absolute;
-    top: 50%;
+    bottom: 20px;          /* ← anchored to bottom instead of centered */
     left: 50%;
-    transform: translate(-50%, -50%);
+    transform: translateX(-50%);   /* ← only horizontal centering now */
     width: 90%;
     text-align: center;
     z-index: 2;

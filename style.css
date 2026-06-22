@@ -86,9 +86,9 @@ body {
 ========================= */
 .poster-text {
     position: absolute;
-    bottom: 20px;          /* ← anchored to bottom instead of centered */
+    bottom: 12px;
     left: 50%;
-    transform: translateX(-50%);   /* ← only horizontal centering now */
+    transform: translateX(-50%);
     width: 90%;
     text-align: center;
     z-index: 2;
@@ -97,12 +97,13 @@ body {
 /* MAIN TITLE */
 .poster-text h1 {
     font-family: 'Baloo 2', cursive;
-    font-size: 34px;
+    font-size: 28px;
     font-weight: 700;
     color: #ffffff;
     text-transform: uppercase;
     letter-spacing: 2px;
     margin-bottom: 10px;
+    white-space: nowrap;
 
     text-shadow:
         0 0 10px rgba(0, 0, 0, 1),
@@ -207,7 +208,8 @@ body {
     }
 
     .poster-text h1 {
-        font-size: 26px;
+        font-size: 22px;
+        white-space: nowrap;
     }
 
     .poster-text h2 {

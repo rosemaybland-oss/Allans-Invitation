@@ -1,0 +1,221 @@
+/* =========================
+   RESET
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* =========================
+   PAGE
+========================= */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #f5f7fa, #e4e8f0);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* =========================
+   CENTER WRAPPER
+========================= */
+.page-wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* =========================
+   INVITATION CARD
+========================= */
+.invite-card {
+    background: #ffffff;
+    border: 4px solid navy;
+    border-radius: 24px;
+    padding: 30px;
+    max-width: 550px;
+    width: 100%;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease;
+}
+
+.invite-card:hover {
+    transform: translateY(-5px);
+}
+
+/* =========================
+   POSTER HEADER
+========================= */
+.poster-header {
+    position: relative;
+    width: 100%;
+    height: 320px;
+    overflow: hidden;
+    border-radius: 18px;
+    margin-bottom: 25px;
+}
+
+/* PHOTO */
+.poster-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* DARK OVERLAY FOR TEXT */
+.poster-header::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, 0.25),
+        rgba(0, 0, 0, 0.85)
+    );
+    z-index: 1;
+}
+
+/* =========================
+   POSTER TEXT
+========================= */
+.poster-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+    text-align: center;
+    z-index: 2;
+}
+
+/* MAIN TITLE */
+.poster-text h1 {
+    font-family: 'Baloo 2', cursive;
+    font-size: 34px;
+    font-weight: 700;
+    color: #ffffff;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+
+    text-shadow:
+        0 0 10px rgba(0, 0, 0, 1),
+        0 0 20px rgba(0, 0, 0, 1),
+        0 4px 12px rgba(0, 0, 0, 1);
+}
+
+/* SUBTITLE */
+.poster-text h2 {
+    font-size: 22px;
+    font-weight: 600;
+    color: #ffd700;
+
+    text-shadow:
+        0 0 8px rgba(0, 0, 0, 1),
+        0 3px 10px rgba(0, 0, 0, 1);
+}
+
+/* =========================
+   BODY TEXT
+========================= */
+.invite-card p {
+    color: #333;
+    line-height: 1.7;
+    margin-bottom: 12px;
+    text-align: center;
+}
+
+/* =========================
+   DETAILS BOX
+========================= */
+.details {
+    background: #f7f9fc;
+    border-left: 5px solid navy;
+    border-radius: 12px;
+    padding: 18px;
+    margin: 20px 0;
+}
+
+.details p {
+    text-align: left;
+    margin-bottom: 8px;
+}
+
+.details p:last-child {
+    margin-bottom: 0;
+}
+
+/* =========================
+   RSVP SECTION
+========================= */
+.rsvp-box {
+    margin-top: 25px;
+    text-align: center;
+    padding-top: 20px;
+    border-top: 2px dashed #bdbdbd;
+}
+
+.rsvp-box h3 {
+    font-family: 'Baloo 2', cursive;
+    font-size: 28px;
+    color: navy;
+    margin-bottom: 10px;
+}
+
+.rsvp-box p {
+    margin-bottom: 15px;
+}
+
+/* =========================
+   GOOGLE FORM RSVP BUTTON
+========================= */
+.rsvp-btn {
+    display: inline-block;
+    padding: 14px 28px;
+    background: rgb(0, 120, 255);
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 12px;
+    font-weight: 600;
+    font-size: 16px;
+    transition: all 0.25s ease;
+    box-shadow: 0 4px 12px rgba(0, 120, 255, 0.3);
+}
+
+.rsvp-btn:hover {
+    background: rgb(0, 140, 255);
+    transform: scale(1.05);
+}
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+@media (max-width: 600px) {
+
+    .invite-card {
+        padding: 20px;
+    }
+
+    .poster-header {
+        height: 250px;
+    }
+
+    .poster-text h1 {
+        font-size: 26px;
+    }
+
+    .poster-text h2 {
+        font-size: 18px;
+    }
+
+    .rsvp-btn {
+        width: 100%;
+        max-width: 260px;
+    }
+}
